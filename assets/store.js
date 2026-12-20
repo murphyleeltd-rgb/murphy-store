@@ -29,21 +29,23 @@
   });
 
   // Device-aware downloads: an .apk file can never open on iPhone or
-  // iPad, so on iOS the Add to Home Screen guidance becomes the main
-  // action, Android-only steps are hidden, and every APK download button
-  // is labelled "Android only". On Android nothing changes.
+  // iPad, so on iOS every APK download button is removed completely —
+  // no tappable element on iOS may lead to an .apk file — the Android
+  // install steps are hidden, and the "Put Murphy Store on your
+  // iPhone" home-screen panel (shown by the is-ios class) becomes the
+  // action instead. On Android nothing changes.
   var ua = navigator.userAgent || '';
   var isiOS =
     /iPhone|iPad|iPod/.test(ua) ||
     (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   if (isiOS) {
     document.body.classList.add('is-ios');
-    Array.prototype.forEach.call(document.querySelectorAll('a.apk-link'), function (a) {
-      a.classList.add('android-only');
-      if (!/Android only/.test(a.textContent)) {
-        a.textContent = a.textContent.trim() + ' — Android only';
+    Array.prototype.forEach.call(
+      document.querySelectorAll('a.apk-link, a[href$=".apk"]'),
+      function (a) {
+        if (a.parentNode) a.parentNode.removeChild(a);
       }
-    });
+    );
   }
 
   var shareBtn = document.getElementById('share-btn');
