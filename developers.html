@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Put your app on Murphy Store — Murphy Store</title>
+<meta name="description" content="Developers: put your app on Murphy Store by Murphylee Ltd. Every app is checked by Murphy before it goes live. Developer account £25 a year, you keep 85% of what your apps earn.">
+<meta name="theme-color" content="#0b1e3a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Murphy Store">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <img class="logo" src="assets/icon-murphy-store.png" alt="Murphy Store logo">
+    <div>
+      <div class="title">Murphy Store</div>
+      <div class="by">by Murphylee Ltd</div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="back" href="index.html">&lsaquo; Store</a>
+
+  <h1 style="font-size:28px;color:#fff;margin:10px 0 4px">Put your app on Murphy Store</h1>
+  <p class="tagline" style="color:var(--gold-soft);font-size:16px;margin:4px 0">Your app, on a store that treats developers fair.</p>
+
+  <section class="detail-section">
+    <h2>How it works</h2>
+    <ol class="ms-steps">
+      <li><strong>Step 1 — Send your app.</strong> Fill in the form below. Your app goes into the checking queue — nothing goes live on Murphy Store without being checked first.</li>
+      <li><strong>Step 2 — Open your developer account.</strong> £25 for 1 year, paid by card below. The money rule is written out plainly before you pay — read it first.</li>
+      <li><strong>Step 3 — Checked by Murphy.</strong> Every app is checked: is it safe, does it do what it says, does it match what you declared? If everything passes, you get the good news by email — <em>"Congratulations, you are now on the Murphy Store"</em> — and your app goes live for people to download. If something fails, you are told what to fix.</li>
+    </ol>
+    <p><strong>The money, plainly:</strong> Murphy Store is free for people. Developers keep <strong>85%</strong> of what their apps earn; the store takes 15%. If you sell a paid app, your 85% goes to your own bank through Stripe — you set that up in Step 2 as well. No bank transfers, no cash — every payment is by card and every sale is recorded.</p>
+    <p>Questions first? Talk to the store: <a href="mailto:murphyleeltd@gmail.com">murphyleeltd@gmail.com</a></p>
+  </section>
+
+  <div class="ms-money-rule">
+    <h3>The money rule — read this before you pay</h3>
+    <p>The £25 developer account fee is <strong>not refundable if your app fails the check</strong>. The fee pays for your account and for the checking work — it does not buy a guaranteed place in the store.</p>
+    <p>If your app fails for something you can fix, you can <strong>fix it and send it again free, as many times as you need</strong>, inside your paid year.</p>
+    <p>If an app is turned away as a scam or dangerous, there is no refund.</p>
+  </div>
+
+  <section class="detail-section">
+    <h2>Step 1 — Send your app</h2>
+    <form class="ms-form" data-ms-submission-form>
+      <label>Your app's name
+        <input type="text" name="app_name" maxlength="120" required>
+      </label>
+      <label>Your name (or your company)
+        <input type="text" name="developer_name" maxlength="120" required>
+      </label>
+      <label>Your email — the decision comes back to this address
+        <input type="email" name="contact_email" maxlength="200" required autocomplete="email">
+      </label>
+      <label>Category
+        <select name="category" required>
+          <option value="Social">Social</option>
+          <option value="Assistant">Assistant</option>
+          <option value="Messaging">Messaging</option>
+          <option value="Food &amp; Shopping">Food &amp; Shopping</option>
+          <option value="Games">Games</option>
+          <option value="Kids &amp; Family">Kids &amp; Family</option>
+          <option value="Music">Music</option>
+          <option value="Business">Business</option>
+          <option value="Education">Education</option>
+          <option value="Health">Health</option>
+          <option value="Utilities">Utilities</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <label>What does your app do? (Say it plainly — this is checked against the app itself)
+        <textarea name="description" rows="5" maxlength="2000" required></textarea>
+      </label>
+      <label>Download link for your app file (a full https:// link to the APK or app file)
+        <input type="url" name="download_url" maxlength="600" required placeholder="https://">
+      </label>
+      <label>Free or paid?</label>
+      <div class="ms-radio-row">
+        <label><input type="radio" name="price_type" value="free" checked> Free — people pay nothing</label>
+        <label><input type="radio" name="price_type" value="paid"> Paid — I choose the price</label>
+      </div>
+      <div id="ms-price-row" style="display:none">
+        <label>Your price in £ (standard store prices run from £0.79 to £49.99)
+          <input type="number" name="price_gbp" min="0.79" max="49.99" step="0.01" placeholder="2.99">
+        </label>
+      </div>
+      <button class="btn" type="submit">Send my app for checking</button>
+      <p class="ms-status" role="status"></p>
+    </form>
+  </section>
+
+  <section class="detail-section" id="ms-step2" style="display:none">
+    <h2>Step 2 — Your developer account</h2>
+    <p>Your submission reference is <strong id="ms-reference"></strong>. Keep it — it ties your payment to your app.</p>
+    <div class="ms-money-rule">
+      <h3>Before you pay — the money rule again, plainly</h3>
+      <p>The £25 fee is not refundable if your app fails the check. It pays for your account and the checking work, not a guaranteed listing. Fixable failures can be fixed and resent free within your paid year. Scams get no refund.</p>
+    </div>
+    <form class="ms-form" onsubmit="return false">
+      <label>Submission reference
+        <input type="text" id="ms-pay-reference" maxlength="20">
+      </label>
+      <label>Your email
+        <input type="email" id="ms-pay-email" maxlength="200">
+      </label>
+    </form>
+    <p>
+      <button class="btn" id="ms-pay-btn" type="button">Pay the £25 developer account fee</button>
+    </p>
+    <p class="ms-status" id="ms-pay-btn-status" role="status"></p>
+    <p class="ms-note">Paid by card on Stripe's secure page — Apple Pay and Google Pay work there too. The money goes to Murphylee Ltd.</p>
+    <h3 class="ms-form-title">Selling a paid app? Set up your payouts</h3>
+    <p class="ms-note">Your 85% is paid to your own bank through your own Stripe account. Set it up once and every sale splits automatically — 85% to you, 15% to the store.</p>
+    <p>
+      <button class="btn ghost" id="ms-connect-btn" type="button">Set up my payouts (Stripe)</button>
+    </p>
+    <p class="ms-status" id="ms-connect-btn-status" role="status"></p>
+  </section>
+
+  <section class="detail-section">
+    <h2>Talk to the store</h2>
+    <p>Email: <a href="mailto:murphyleeltd@gmail.com">murphyleeltd@gmail.com</a> — a person at Murphylee Ltd reads it.</p>
+  </section>
+
+  <footer>
+    <p>Murphy Store is made by Murphylee Ltd, Clacton-on-Sea, England. This is the official web version of Murphy Store.</p>
+  </footer>
+</div>
+<script src="assets/forms.js"></script>
+</body>
+</html>

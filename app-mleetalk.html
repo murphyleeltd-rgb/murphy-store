@@ -41,7 +41,7 @@
   </div>
 
   <div class="tiles">
-    <div class="tile"><div class="v">—</div><div class="k">Ratings</div><div class="stars">☆☆☆☆☆</div><div class="k" style="text-transform:none;letter-spacing:0">No ratings yet</div></div>
+    <div class="tile" data-ms-tile><div class="v">—</div><div class="k">Ratings</div><div class="stars">☆☆☆☆☆</div><div class="k" style="text-transform:none;letter-spacing:0">No ratings yet</div></div>
     <div class="tile"><div class="v">16+</div><div class="k">Age rating</div></div>
     <div class="tile"><div class="v">In testing</div><div class="k">Status</div></div>
     <div class="tile"><div class="v">Free</div><div class="k">Price</div></div>
@@ -65,9 +65,48 @@
     <p class="devline">Category: Social &middot; Developer: Murphylee Ltd &middot; Version 1.0 &middot; Age rating 16+</p>
   </section>
 
-  <section class="detail-section">
+  <section class="detail-section" data-ms-app="mleetalk">
     <h2>Ratings &amp; Reviews</h2>
-    <p><span class="stars">☆☆☆☆☆</span> No ratings yet. Reviews open to people who have downloaded the app.</p>
+    <div class="ms-summary"><p><span class="stars">☆☆☆☆☆</span> No ratings yet. Reviews open to people who have downloaded the app.</p></div>
+    <div class="ms-review-list"></div>
+
+    <h3 class="ms-form-title">Write a review</h3>
+    <p class="ms-note">Tell people what you think of MLeeTalk. Reviews are checked before they appear, so this page stays fair and free of spam.</p>
+    <form class="ms-form" data-ms-review-form>
+      <label>Your name
+        <input type="text" name="name" maxlength="80" required autocomplete="name">
+      </label>
+      <label>Your rating
+        <select name="rating" required>
+          <option value="5">5 stars — love it</option>
+          <option value="4">4 stars — good</option>
+          <option value="3">3 stars — it is OK</option>
+          <option value="2">2 stars — not good</option>
+          <option value="1">1 star — bad</option>
+        </select>
+      </label>
+      <label>Your review
+        <textarea name="text" rows="4" maxlength="1500" required placeholder="What is good about it? What could be better?"></textarea>
+      </label>
+      <button class="btn small" type="submit">Send my review</button>
+      <p class="ms-status" role="status"></p>
+    </form>
+
+    <h3 class="ms-form-title">Report a problem with this app</h3>
+    <p class="ms-note">If this app does something it should not — anything that worries you — tell the store owner here. Complaints are never shown in public. They go straight to Murphylee Ltd, and the owner reads every one.</p>
+    <form class="ms-form" data-ms-complaint-form>
+      <label>Your name
+        <input type="text" name="name" maxlength="80" required autocomplete="name">
+      </label>
+      <label>How can we reach you?
+        <input type="text" name="contact" maxlength="200" required placeholder="Your email or phone number" autocomplete="email">
+      </label>
+      <label>What happened?
+        <textarea name="text" rows="4" maxlength="2000" required placeholder="Tell us plainly what the app did."></textarea>
+      </label>
+      <button class="btn small ghost" type="submit">Send my complaint</button>
+      <p class="ms-status" role="status"></p>
+    </form>
   </section>
 
   <section class="detail-section">
@@ -101,5 +140,6 @@
   </footer>
 </div>
 <script src="assets/store.js"></script>
+<script src="assets/forms.js"></script>
 </body>
 </html>
