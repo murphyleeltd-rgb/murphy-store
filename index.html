@@ -3,34 +3,164 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Murphy Store — Download for Android</title>
-<style>
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b1530;color:#f5f1e6;display:flex;min-height:100vh;align-items:center;justify-content:center}
-  .card{max-width:520px;margin:24px;padding:36px 28px;background:#101d42;border:1px solid #c9a227;border-radius:18px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.45)}
-  .logo{width:92px;height:92px;margin:0 auto 14px;border-radius:22px;background:#0b1530;border:2px solid #c9a227;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:800;color:#c9a227}
-  h1{margin:6px 0 4px;font-size:30px;color:#fff}
-  .by{color:#c9a227;margin:0 0 18px;font-size:15px}
-  p{line-height:1.55;color:#e8e2d2}
-  .btn{display:inline-block;margin:16px 0 8px;padding:16px 34px;background:#c9a227;color:#0b1530;font-weight:800;font-size:19px;border-radius:12px;text-decoration:none}
-  .meta{font-size:13px;color:#9aa5c4}
-  ol{text-align:left;line-height:1.6;color:#e8e2d2;padding-left:22px}
-  .foot{margin-top:22px;font-size:12px;color:#7c87a8}
-</style>
+<title>Murphy Store — Murphylee Ltd</title>
+<meta name="description" content="Murphy Store — Deejay's own app store by Murphylee Ltd. Browse the Murphy family of apps: MLeeTalk, Murphy, MurphyTalk and Decena Food Services.">
+<meta name="theme-color" content="#0b1e3a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Murphy Store">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="card">
-  <div class="logo">M</div>
-  <h1>Murphy Store</h1>
-  <p class="by">by Murphylee Ltd</p>
-  <p>Your apps, your store. Download the Murphy Store app for Android and browse the Murphy family of apps in one place.</p>
-  <a class="btn" href="https://github.com/murphyleeltd-rgb/murphy-store/releases/download/v1.0.0/Murphy-Store.apk">Download for Android</a>
-  <p class="meta">Version 1.0.0 &middot; 20 MB &middot; Android 7.0 and above</p>
-  <ol>
-    <li>Tap the download button on your Android phone.</li>
-    <li>Open the downloaded file, Murphy-Store.apk.</li>
-    <li>If your phone asks, allow installs from your browser, then tap Install.</li>
-  </ol>
-  <p class="foot">Murphy Store is made by Murphylee Ltd, Clacton-on-Sea, England. This is the official download page for the app.</p>
+<header class="site-header">
+  <div class="inner">
+    <img class="logo" src="assets/icon-murphy-store.png" alt="Murphy Store logo">
+    <div>
+      <div class="title">Murphy Store</div>
+      <div class="by">by Murphylee Ltd</div>
+    </div>
+    <div class="spacer"></div>
+    <a class="pill-link" href="app-murphy-store.html">Get the app</a>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="searchbox">
+    <input id="store-search" type="search" placeholder="Search apps, categories, developers" aria-label="Search apps">
+  </div>
+  <div class="cats" role="group" aria-label="Categories">
+    <button class="cat" data-cat="All" aria-pressed="true">All</button>
+    <button class="cat" data-cat="Social" aria-pressed="false">Social</button>
+    <button class="cat" data-cat="Assistant" aria-pressed="false">Assistant</button>
+    <button class="cat" data-cat="Messaging" aria-pressed="false">Messaging</button>
+    <button class="cat" data-cat="Food &amp; Shopping" aria-pressed="false">Food &amp; Shopping</button>
+  </div>
+
+  <section class="download-card" aria-label="Download the Murphy Store app">
+    <div class="row">
+      <img class="logo" src="assets/icon-murphy-store.png" alt="Murphy Store app icon">
+      <div>
+        <h2>Murphy Store for Android</h2>
+        <p class="tag">Your apps, your store — the Murphy Store app itself.</p>
+        <a class="btn" href="https://github.com/murphyleeltd-rgb/murphy-store/releases/download/v1.0.0/Murphy-Store.apk">Download for Android</a>
+        <p class="meta">Version 1.0.0 &middot; 20 MB &middot; Android 7.0 and above &middot; Free</p>
+      </div>
+    </div>
+    <ol>
+      <li>Tap the download button on your Android phone.</li>
+      <li>Open the downloaded file, Murphy-Store.apk.</li>
+      <li>If your phone asks, allow installs from your browser, then tap Install.</li>
+    </ol>
+    <p class="meta">On iPhone or iPad? Use this web version — see the note below. <a href="app-murphy-store.html">More about the Murphy Store app</a></p>
+  </section>
+
+  <h2 class="section">Featured</h2>
+  <p class="section-sub">Featured &middot; From the Murphy family</p>
+  <div class="featured-row">
+    <a class="feature-card" href="app-mleetalk.html" data-app data-name="MLeeTalk" data-cat="Social" data-text="MLeeTalk social posts live video music gifts Murphylee Ltd">
+      <p class="kicker">Featured &middot; Social</p>
+      <img class="icon" src="assets/icon-mleetalk.png" alt="MLeeTalk icon">
+      <h3>MLeeTalk</h3>
+      <p class="tagline">Posts, live video, music and gifts — your people, your stage.</p>
+      <p class="catline">Murphylee Ltd &middot; Social &middot; Free<br><span class="stars">☆☆☆☆☆ <span class="none">No ratings yet</span></span></p>
+    </a>
+    <a class="feature-card" href="app-murphy.html" data-app data-name="Murphy" data-cat="Assistant" data-text="Murphy assistant voice hands-free Murphylee Ltd">
+      <p class="kicker">Featured &middot; Assistant</p>
+      <img class="icon" src="assets/icon-murphy.png" alt="Murphy icon">
+      <h3>Murphy</h3>
+      <p class="tagline">Your hands-free voice assistant — just say it, Murphy does it.</p>
+      <p class="catline">Murphylee Ltd &middot; Assistant &middot; Free<br><span class="stars">☆☆☆☆☆ <span class="none">No ratings yet</span></span></p>
+    </a>
+    <a class="feature-card" href="app-murphytalk.html" data-app data-name="MurphyTalk" data-cat="Messaging" data-text="MurphyTalk messaging calls groups watch-together Murphylee Ltd">
+      <p class="kicker">Featured &middot; Messaging</p>
+      <img class="icon" src="assets/icon-murphytalk.png" alt="MurphyTalk icon">
+      <h3>MurphyTalk</h3>
+      <p class="tagline">Messages and calls, with watch-together and selling built in.</p>
+      <p class="catline">Murphylee Ltd &middot; Messaging &middot; Free<br><span class="stars">☆☆☆☆☆ <span class="none">No ratings yet</span></span></p>
+    </a>
+    <a class="feature-card" href="app-decena.html" data-app data-name="Decena Food Services" data-cat="Food &amp; Shopping" data-text="Decena Food Services food shopping African groceries combos delivery">
+      <p class="kicker">Featured &middot; Food &amp; Shopping</p>
+      <div class="icon-tile-letter decena-bg" style="width:64px;height:64px;border-radius:15px;font-size:32px;margin-bottom:12px">D</div>
+      <h3>Decena</h3>
+      <p class="tagline">African food, combos and delivery — straight from Decena.</p>
+      <p class="catline">Decena Food Services &middot; Food &amp; Shopping &middot; Free<br><span class="stars">☆☆☆☆☆ <span class="none">No ratings yet</span></span></p>
+    </a>
+  </div>
+
+  <h2 class="section">All apps</h2>
+  <p class="section-sub">Every app on Murphy Store is reviewed and signed before it goes live — if it is on Murphy Store, it has been checked.</p>
+  <div class="app-list">
+    <a class="app-row" href="app-mleetalk.html" data-app data-name="MLeeTalk" data-cat="Social" data-text="MLeeTalk social posts live video music gifts Murphylee Ltd">
+      <img class="icon" src="assets/icon-mleetalk.png" alt="MLeeTalk icon">
+      <div class="info">
+        <h3>MLeeTalk <span class="status testing">In testing</span></h3>
+        <p class="tagline">Posts, live video, music and gifts — your people, your stage.</p>
+        <p class="devline">Murphylee Ltd &middot; Social &middot; Free</p>
+      </div>
+      <span class="get">View</span>
+    </a>
+    <a class="app-row" href="app-murphy.html" data-app data-name="Murphy" data-cat="Assistant" data-text="Murphy assistant voice hands-free Murphylee Ltd">
+      <img class="icon" src="assets/icon-murphy.png" alt="Murphy icon">
+      <div class="info">
+        <h3>Murphy <span class="status soon">Coming soon</span></h3>
+        <p class="tagline">Your hands-free voice assistant — just say it, Murphy does it.</p>
+        <p class="devline">Murphylee Ltd &middot; Assistant &middot; Free</p>
+      </div>
+      <span class="get soon">View</span>
+    </a>
+    <a class="app-row" href="app-murphytalk.html" data-app data-name="MurphyTalk" data-cat="Messaging" data-text="MurphyTalk messaging calls groups watch-together Murphylee Ltd">
+      <img class="icon" src="assets/icon-murphytalk.png" alt="MurphyTalk icon">
+      <div class="info">
+        <h3>MurphyTalk <span class="status soon">Coming soon</span></h3>
+        <p class="tagline">Messages and calls, with watch-together and selling built in.</p>
+        <p class="devline">Murphylee Ltd &middot; Messaging &middot; Free</p>
+      </div>
+      <span class="get soon">View</span>
+    </a>
+    <a class="app-row" href="app-decena.html" data-app data-name="Decena Food Services" data-cat="Food &amp; Shopping" data-text="Decena Food Services food shopping African groceries combos delivery">
+      <div class="icon-tile-letter decena-bg">D</div>
+      <div class="info">
+        <h3>Decena <span class="status soon">Coming soon</span></h3>
+        <p class="tagline">African food, combos and delivery — straight from Decena.</p>
+        <p class="devline">Decena Food Services &middot; Food &amp; Shopping &middot; Free</p>
+      </div>
+      <span class="get soon">View</span>
+    </a>
+  </div>
+  <div class="no-results" id="no-results">No apps match that search yet. Try another word or category.</div>
+
+  <section class="note-box">
+    <h3>One store, every screen</h3>
+    <p>Murphy Store is made to open on whatever screen is in front of you — phone, tablet, laptop or the big TV — with 1 account across all of them. Start a download on 1 screen, and your apps are yours on every screen. This web page is already built that way: open it on each of your screens and it fits.</p>
+    <div class="screens">
+      <div class="tile">Phone</div>
+      <div class="tile">Tablet &amp; iPad</div>
+      <div class="tile">Laptop &amp; computer</div>
+      <div class="tile">TV</div>
+    </div>
+  </section>
+
+  <section class="note-box">
+    <h3>Murphy Store on iPhone</h3>
+    <p>In the UK, the installable Murphy Store app is for Android phones. On iPhone and iPad, this web version is your Murphy Store — it has the same apps and the same pages.</p>
+    <p><strong>On iPhone, tap Share then Add to Home Screen to keep Murphy Store on your phone.</strong> It will sit on your home screen with its own icon, just like an app.</p>
+  </section>
+
+  <section class="note-box">
+    <h3>For developers</h3>
+    <p>Murphy Store is Deejay's own app store, run by Murphylee Ltd. Outside developers will be able to put their apps on Murphy Store: a developer account is £25 a year, every app is checked and signed before it goes live, and developers keep 85% of what their apps earn. Developer sign-up opens soon.</p>
+  </section>
+
+  <footer>
+    <p>Murphy Store is made by Murphylee Ltd, Clacton-on-Sea, England. This is the official web version of Murphy Store.</p>
+    <p>The Murphy family: MLeeTalk &middot; Murphy &middot; MurphyTalk &middot; Decena Food Services.</p>
+  </footer>
 </div>
+<script src="assets/store.js"></script>
 </body>
 </html>
