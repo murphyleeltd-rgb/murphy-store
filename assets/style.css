@@ -51,6 +51,12 @@ img{display:block}
 .btn.small{padding:9px 20px;font-size:14px;margin-top:0}
 .meta{font-size:13px;color:var(--dim);margin-top:10px}
 .download-card ol{margin:14px 0 0;padding-left:22px;color:var(--ink)}
+/* Device-aware downloads (iOS): the home-screen guidance becomes the main
+   action, Android-only steps are hidden, APK buttons are dimmed+labelled. */
+.ios-main-action{display:none;margin-top:16px;padding:16px 18px;background:var(--navy-card);border:1px solid var(--gold);border-radius:12px;color:var(--ink)}
+body.is-ios .ios-main-action{display:block}
+body.is-ios .android-only-steps{display:none}
+a.btn.android-only{opacity:.55}
 .download-card ol li{margin:3px 0}
 
 /* Sections */
