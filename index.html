@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Murphy Store">
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
 <header class="site-header">
@@ -41,7 +41,7 @@
     <button class="cat" data-cat="Food &amp; Shopping" aria-pressed="false">Food &amp; Shopping</button>
   </div>
 
-  <section class="download-card" aria-label="Download the Murphy Store app">
+  <section class="download-card" id="get-store" aria-label="Download the Murphy Store app">
     <div class="row">
       <img class="logo" src="assets/icon-murphy-store.png" alt="Murphy Store app icon">
       <div>
@@ -157,10 +157,15 @@
     <h3>One store, every screen</h3>
     <p>Murphy Store is made to open on whatever screen is in front of you — phone, tablet, laptop or the big TV — with 1 account across all of them. Start a download on 1 screen, and your apps are yours on every screen. This web page is already built that way: open it on each of your screens and it fits.</p>
     <div class="screens">
-      <div class="tile">Phone</div>
-      <div class="tile">Tablet &amp; iPad</div>
-      <div class="tile">Laptop &amp; computer</div>
-      <div class="tile">TV</div>
+      <button class="tile" type="button" data-screen="phone">Phone</button>
+      <button class="tile" type="button" data-screen="tablet">Tablet &amp; iPad</button>
+      <button class="tile" type="button" data-screen="laptop">Laptop &amp; computer</button>
+      <button class="tile" type="button" data-screen="tv">TV</button>
+    </div>
+    <div class="iphone-panel" id="screen-panel" tabindex="-1" hidden>
+      <h3 id="screen-panel-title"></h3>
+      <p id="screen-panel-text"></p>
+      <p id="screen-panel-link-wrap"><a class="btn" href="#get-store">Go to the download buttons</a></p>
     </div>
   </section>
 
@@ -181,7 +186,7 @@
     <p>The Murphy family: MLeeTalk &middot; Murphy &middot; MurphyTalk &middot; Decena Food Services.</p>
   </footer>
 </div>
-<script src="assets/store.js?v=7"></script>
+<script src="assets/store.js?v=8"></script>
 
 <section class="android-only-steps" style="max-width:520px;margin:18px auto;padding:20px;background:#101d42;border:1px solid #c9a227;border-radius:14px;text-align:left">
   <h2 style="color:#c9a227;margin:0 0 10px;font-size:20px">First time only — if your phone asks for permission</h2>

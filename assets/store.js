@@ -86,6 +86,35 @@
     }
   );
 
+  // "One store, every screen" tiles: every tile is a real button.
+  // Tapping one opens the panel under the tiles with the true
+  // position for that screen — no dead tiles.
+  var screenInfo = {
+    phone: { title: 'Murphy Store on your phone', link: true, text: 'Android phone: install the store app from the download buttons at the top of this page. iPhone: Murphy Store is a web app on iPhone — tap Share, then Add to Home Screen, and it sits on your phone like an app.' },
+    tablet: { title: 'Murphy Store on tablet & iPad', link: true, text: 'Android tablet: use the same Android download at the top of this page. iPad: Murphy Store is a web app on iPad — open this page in Safari, tap Share, then Add to Home Screen.' },
+    laptop: { title: 'Murphy Store on laptop & computer', link: false, text: 'You are looking at it — Murphy Store opens in your computer\u2019s browser, with nothing to install. Bookmark this page and it is there whenever you want it.' },
+    tv: { title: 'Murphy Store on TV', link: false, text: 'The TV version of Murphy Store is being made — it is not out yet. Today you can open this page in your TV\u2019s browser to browse the store; downloads stay on your phone for now.' }
+  };
+  var screenPanel = document.getElementById('screen-panel');
+  if (screenPanel) {
+    var spTitle = document.getElementById('screen-panel-title');
+    var spText = document.getElementById('screen-panel-text');
+    var spLink = document.getElementById('screen-panel-link-wrap');
+    Array.prototype.forEach.call(document.querySelectorAll('.screens .tile'), function (tile) {
+      tile.addEventListener('click', function () {
+        var info = screenInfo[tile.getAttribute('data-screen')];
+        if (!info) return;
+        spTitle.textContent = info.title;
+        spText.textContent = info.text;
+        spLink.style.display = info.link ? '' : 'none';
+        screenPanel.hidden = false;
+        screenPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        screenPanel.classList.add('panel-highlight');
+        setTimeout(function () { screenPanel.classList.remove('panel-highlight'); }, 2600);
+      });
+    });
+  }
+
   var shareBtn = document.getElementById('share-btn');
   if (shareBtn) {
     shareBtn.addEventListener('click', function () {

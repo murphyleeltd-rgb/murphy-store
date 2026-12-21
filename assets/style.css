@@ -114,7 +114,8 @@ h2.section{font-size:21px;color:#fff;margin:34px 0 6px}
 .note-box h3{margin:0 0 6px;color:#fff;font-size:17px}
 .note-box p{margin:6px 0;color:var(--ink)}
 .screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:12px}
-.screens .tile{background:var(--navy-card2);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;color:var(--cream);font-size:14px}
+.screens .tile{background:var(--navy-card2);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:700;color:var(--cream);font-size:14px;font-family:inherit;cursor:pointer;width:100%}
+.screens .tile:hover{border-color:var(--gold)}
 
 /* App detail pages */
 .back{display:inline-block;margin:20px 0 6px;color:var(--gold);text-decoration:none;font-weight:700}
