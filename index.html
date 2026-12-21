@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Murphy Store">
-<link rel="stylesheet" href="assets/style.css?v=5">
+<link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
 <header class="site-header">
@@ -45,12 +45,17 @@
     <div class="row">
       <img class="logo" src="assets/icon-murphy-store.png" alt="Murphy Store app icon">
       <div>
-        <h2>Murphy Store for Android</h2>
-        <p class="tag">Your apps, your store — the Murphy Store app itself.</p>
-        <a class="btn apk-link" href="https://github.com/murphyleeltd-rgb/murphy-store/releases/download/v1.0.0/Murphy-Store.apk">Download for Android</a>
+        <h2>Get Murphy Store on your phone</h2>
+        <p class="tag">Your apps, your store — the Murphy Store app itself. Pick your phone:</p>
+        <div class="download-pair">
+          <a class="btn apk-link" href="https://github.com/murphyleeltd-rgb/murphy-store/releases/download/v1.0.0/Murphy-Store.apk">Download for Android</a>
+          <a class="btn btn-iphone iphone-btn" href="#iphone-panel">Get it for iPhone</a>
+        </div>
         <p class="meta">Version 1.0.0 &middot; 20 MB &middot; Android 7.0 and above &middot; Free</p>
-        <div class="ios-main-action">
+        <p class="iphone-note">iPhone: Apple requires you to tap Share, then Add to Home Screen yourself — no website can do that final step automatically in the UK.</p>
+        <div class="iphone-panel" id="iphone-panel" tabindex="-1">
           <h3>Put Murphy Store on your iPhone</h3>
+          <p>It stays on your phone and opens like an app:</p>
           <ol>
             <li>Tap the <strong>Share</strong> button.</li>
             <li>Tap <strong>Add to Home Screen</strong>.</li>
@@ -176,7 +181,7 @@
     <p>The Murphy family: MLeeTalk &middot; Murphy &middot; MurphyTalk &middot; Decena Food Services.</p>
   </footer>
 </div>
-<script src="assets/store.js?v=5"></script>
+<script src="assets/store.js?v=6"></script>
 
 <section class="android-only-steps" style="max-width:520px;margin:18px auto;padding:20px;background:#101d42;border:1px solid #c9a227;border-radius:14px;text-align:left">
   <h2 style="color:#c9a227;margin:0 0 10px;font-size:20px">First time only — if your phone asks for permission</h2>

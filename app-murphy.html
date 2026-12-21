@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Murphy Store">
-<link rel="stylesheet" href="assets/style.css?v=5">
+<link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
 <header class="site-header">
@@ -35,8 +35,21 @@
       <h1>Murphy</h1>
       <p class="tagline">Your hands-free voice assistant — just say it, Murphy does it.</p>
       <p class="devline">Murphylee Ltd &middot; Assistant</p>
-      <span class="btn" style="background:transparent;color:var(--dim);border:1px solid var(--line);cursor:default">Coming soon</span>
+      <div class="download-pair">
+        <span class="btn btn-soon" aria-disabled="true">Download for Android — coming soon</span>
+        <a class="btn btn-iphone iphone-btn" href="#iphone-panel">Get it for iPhone</a>
+      </div>
       <p class="meta">Free &middot; Murphy is not out yet — this page shows what is coming.</p>
+      <p class="iphone-note">iPhone: Apple requires you to tap Share, then Add to Home Screen yourself — no website can do that final step automatically in the UK.</p>
+      <div class="iphone-panel" id="iphone-panel" tabindex="-1">
+        <h3>Murphy on iPhone</h3>
+        <p>Murphy is not out yet on any phone, so there is nothing to download yet. To keep this Murphy page on your iPhone until it launches, save it to your home screen — it stays on your phone and opens like an app:</p>
+        <ol>
+          <li>Tap the <strong>Share</strong> button.</li>
+          <li>Tap <strong>Add to Home Screen</strong>.</li>
+          <li>Open it from your home screen to check back on Murphy.</li>
+        </ol>
+      </div>
     </div>
   </div>
 
@@ -98,6 +111,6 @@
     <p>Murphy Store is made by Murphylee Ltd, Clacton-on-Sea, England. This is the official web version of Murphy Store.</p>
   </footer>
 </div>
-<script src="assets/store.js?v=5"></script>
+<script src="assets/store.js?v=6"></script>
 </body>
 </html>

@@ -51,15 +51,29 @@ img{display:block}
 .btn.small{padding:9px 20px;font-size:14px;margin-top:0}
 .meta{font-size:13px;color:var(--dim);margin-top:10px}
 .download-card ol{margin:14px 0 0;padding-left:22px;color:var(--ink)}
-/* Device-aware downloads (iOS): the "Put Murphy Store on your iPhone"
-   home-screen panel becomes the action, Android-only steps are hidden,
-   and store.js removes every APK download button completely. */
-.ios-main-action{display:none;margin-top:16px;padding:16px 18px;background:var(--navy-card);border:1px solid var(--gold);border-radius:12px;color:var(--ink)}
-.ios-main-action h3{margin:0 0 8px;font-size:18px;color:#fff}
-.ios-main-action ol{margin:0;padding-left:22px}
-.ios-main-action ol li{margin:4px 0}
-body.is-ios .ios-main-action{display:block}
+/* Side-by-side phone choice (2026-12-21): BOTH buttons are always
+   visible — "Download for Android" and "Get it for iPhone" — one clear
+   tap each. The iPhone button jumps straight to the iPhone panel.
+   On iOS, store.js points the Android button at that same panel
+   instead of the .apk file, so an iPhone can never download an .apk,
+   and the Android-only install steps are hidden. */
+.download-pair{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px;align-items:stretch}
+.download-pair .btn{margin-top:0;flex:1 1 210px;text-align:center;display:flex;align-items:center;justify-content:center}
+.btn-iphone{background:var(--navy-card2);color:#fff;border:2px solid var(--gold)}
+.btn-iphone:hover{border-color:#fff}
+.btn-soon{background:transparent;color:var(--dim);border:1px solid var(--line);cursor:default}
+.iphone-note{font-size:13px;color:var(--dim);margin-top:10px}
+.iphone-panel{margin-top:16px;padding:18px 20px;background:var(--navy-card);border:2px solid var(--gold);border-radius:12px;color:var(--ink)}
+.iphone-panel h3{margin:0 0 8px;font-size:20px;color:#fff}
+.iphone-panel p{margin:6px 0;font-size:16px}
+.iphone-panel ol{margin:8px 0 0;padding-left:24px;font-size:17px}
+.iphone-panel ol li{margin:6px 0}
+.iphone-panel.panel-highlight{outline:4px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px rgba(212,167,44,.55)}
 body.is-ios .android-only-steps{display:none}
+@media (max-width:560px){
+  .download-pair{flex-direction:column}
+  .download-pair .btn{flex:1 1 auto;width:100%}
+}
 .download-card ol li{margin:3px 0}
 
 /* Sections */
